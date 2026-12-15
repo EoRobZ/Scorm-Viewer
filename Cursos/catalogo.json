@@ -1,0 +1,12 @@
+[
+  {
+    "id": "treinamento-01",
+    "titulo": "Treinamento 01",
+    "arquivo": "treinamento-01.zip"
+  },
+  {
+    "id": "treinamento-02",
+    "titulo": "Treinamento 02",
+    "arquivo": "treinamento-02.zip"
+  }
+]
