@@ -1,0 +1,8 @@
+CENTRAL DE TREINAMENTOS
+1. Substitua o index.html antigo pelo novo.
+2. Crie as pastas curso-01 e curso-02 ao lado do index.html.
+3. Extraia cada ZIP na pasta correspondente. O story.html (se presente) deve ficar diretamente dentro dela, mantendo os demais arquivos e subpastas.
+4. Preferencialmente use a publicação Web do Storyline. Um pacote SCORM pode depender de LMS e não funcionar corretamente no Pages. Se isso ocorrer, publique para Web ou use Review 360/SCORM Cloud.
+5. No GitHub Desktop: Commit to main e Push origin. Abra o endereço Pages existente.
+6. Para alterar os nomes, edite os dois títulos no index.html. Se a publicação Web usar outro arquivo inicial, altere os respectivos href.
+AVISO: GitHub Pages público deixa todo o conteúdo acessível. Não publique material confidencial sem autorização. Não há rastreamento LMS. Os cursos não estão incluídos.
