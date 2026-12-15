@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<manifest identifier="_6mkxo10iLkX" version="1.3" xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3" xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd
+                        http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd
+                        http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd
+                        http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd
+                        http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>CAM 1.3</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location>
+  </metadata>
+  <organizations default="Trilha_Tecnica_V1_ORG">
+    <organization identifier="Trilha_Tecnica_V1_ORG" adlseq:objectivesGlobalToSystem="false">
+      <title>Trilha Tecnica V1</title>
+      <item identifier="Sesi_NR5_SCO" identifierref="__6mkxo10iLkX_RES" isvisible="true">
+        <title>Trilha Tecnica V1</title>
+      </item>
+      <metadata>
+        <adlcp:location>metadata.xml</adlcp:location>
+      </metadata>
+      <imsss:sequencing>
+        <imsss:controlMode choice="true" flow="true" />
+        <imsss:deliveryControls tracked="true" completionSetByContent="false" objectiveSetByContent="false" />
+      </imsss:sequencing>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6mkxo10iLkX_RES" type="webcontent" adlcp:scormType="sco" href="index_lms.html">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/66WxQEuBq40.png" />
+      <file href="mobile/6BDGpfcdSc5.png" />
+      <file href="mobile/64DF4aeeFxf.png" />
+      <file href="mobile/65YVgNbPcc9.png" />
+      <file href="mobile/5hWSRQonmNh.png" />
+      <file href="mobile/63LTyqyFARf.png" />
+      <file href="mobile/5h81BWCUTcg.png" />
+      <file href="mobile/5neerIQD2oh_P_976_197_641_391.png" />
+      <file href="mobile/61iM15lyHar.png" />
+      <file href="mobile/6jcj4m1DTDZ.png" />
+      <file href="mobile/5h81BWCUTcg_P_971_695_769_207.png" />
+      <file href="mobile/6N7HYtbGaG0.png" />
+      <file href="mobile/6rDU1HlP0yB.png" />
+      <file href="mobile/5cSmWPJh6Fb.png" />
+      <file href="mobile/6Ta9I2FDX8i.png" />
+      <file href="mobile/5oFUCAfuR3n.png" />
+      <file href="mobile/6q7qdDGN0Fr_P_33_184_238_378.png" />
+      <file href="mobile/5tyxWRPm51r.png" />
+      <file href="mobile/5sNBYTPHcju.png" />
+      <file href="mobile/5mhrQWkK9c5.png" />
+      <file href="mobile/65dfosFsSaa.png" />
+      <file href="mobile/6mX4lZ7iZ92.png" />
+      <file href="mobile/68w0qW5rwS6.png" />
+      <file href="mobile/5fevCHkalf6.png" />
+      <file href="mobile/6QuIJl0rrdN.png" />
+      <file href="mobile/63qZ8cwCfYw.png" />
+      <file href="mobile/6aWp4p6QhUq.png" />
+      <file href="mobile/6dmF0MXGSj1.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5bd7ZxWU4x3.js" />
+      <file href="html5/data/js/5cyIkqCgKrW.js" />
+      <file href="html5/data/js/5d2eE6FrRSV.js" />
+      <file href="html5/data/js/5dG6zj5tCHu.js" />
+      <file href="html5/data/js/5dnhuEJXN3e.js" />
+      <file href="html5/data/js/5dTaN4mwHA8.js" />
+      <file href="html5/data/js/5hvWleVHQAi.js" />
+      <file href="html5/data/js/5iMZYwTKf3i.js" />
+      <file href="html5/data/js/5qVD3m76clu.js" />
+      <file href="html5/data/js/5xkCmIxpnA2.js" />
+      <file href="html5/data/js/6BmvVQqLfqh.js" />
+      <file href="html5/data/js/6C51ugIJpu5.js" />
+      <file href="html5/data/js/6C8we4L8HWB.js" />
+      <file href="html5/data/js/6ce3S15vR28.js" />
+      <file href="html5/data/js/6kcvkHtLJSx.js" />
+      <file href="html5/data/js/6kE21KDiSaJ.js" />
+      <file href="html5/data/js/6KI3xIpbqIc.js" />
+      <file href="html5/data/js/6raeosnZNre.js" />
+      <file href="html5/data/js/6WLOFyrXlNJ.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
