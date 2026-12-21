@@ -1,0 +1,11 @@
+Itaú — Papo de Consignado INSS | Trilha Técnica V3.2
+Base: pacote comportamental V2.4 fornecido pelo cliente. Player, logotipo, moeda, CSS, ícones e jogo de plataforma herdados diretamente.
+44 telas, 5 checkpoints de plataforma, 4 casos avaliativos, simulador e ordenação de etapas. 900 pontos, nota 0–100.
+Abra index.html para teste local; importe o ZIP no LMS como SCORM 1.2.
+Fontes: a base fornecida contém apenas instruções, sem os arquivos de fontes Itaú. O CSS original usa fontes locais quando disponíveis; caso contrário, Arial. Para distribuição oficial, inserir fontes autorizadas pelo cliente conforme assets/fonts/LEIA-ME.txt.
+As divergências nos materiais técnicos permanecem sinalizadas em REVISAO-CLIENTE.txt; validar antes da publicação definitiva.
+As fotografias principais mantêm a resolução original disponível; imagens menores são usadas como apoio, sem upscale.
+
+V3.1: 12 telas redesenhadas (4, 5, 10, 16, 18, 20, 27, 28, 29, 33, 35, 38). Seis novas práticas obrigatórias sem pontos; seis recursos de consulta visual. Pontuação e 44 telas preservadas. O progresso local da V3.0 não migra; use uma nova tentativa no LMS para testar.
+
+V3.2: revisão dos slides 2, 4, 5, 7, 13, 16, 19, 35 e padrões equivalentes; atividade de associação no slide 18, com drag and drop e alternativa por seleção. Slide 38 permanece com seleção por categoria. Progresso V3.1 compatível; para revisar a nova atividade, use uma nova tentativa.
