@@ -1,0 +1,20 @@
+Papo de Consórcio — Rev12
+36 telas do roteiro + 4 checkpoints obrigatórios (40 telas navegáveis).
+Checkpoints após 12, 20, 29 e 35. Telas 31–33 são casos comentados, sem quiz duplicado.
+Uma pergunta por fase. Pontuação: +10 por acerto, uma vez por fase; nota pedagógica = acertos na primeira confirmação / 4. Não há nota mínima definida.
+O aluno precisa responder e alcançar a bandeira em cada fase, além de visitar todas as telas.
+SCORM 1.2: um único SCO; iframe do checkpoint não inicializa nem encerra a API. Progresso e respostas em suspend_data; nota na conclusão explícita.
+Sessões antigas: localização e telas visitadas são recuperadas quando disponíveis, mas checkpoints novos são obrigatórios. Uma tentativa já concluída no LMS é tratada como revisão sem sobrescrever a nota.
+Arquivo index.html abre o projeto no navegador; recomenda-se servir por HTTP local para avaliação. O HTML independente não precisa de servidor.
+Assets e textos independentes. Tipografia Itaú incorporada no CSS.
+Homologação real no LMS pendente.
+
+Rev10: cabeçalho e rodapé compactos, maior área de conteúdo, ajuste da forma decorativa e composição da contemplação; lógica SCORM e checkpoints preservados.
+
+Rev11: 52 assets SVG atualizados com Bootstrap Icons (50) e Tabler Icons (2, moto e lance), incluindo reaproveitamento direto da Trilha Comportamental Rev03, símbolos de navegação e ícones sem dependência externa. Mapa e licença em assets/icons. Assets do jogo preservados.
+
+Rev12: tela 5 exige quatro etapas; HTML começa uma nova tentativa em cada abertura (LMS preserva retomada). Ajustes de alinhamento, ordem de entrada, conectores e encerramento. Fotografias adicionais reaproveitadas da Trilha Comportamental Rev03 e redistribuídas por tema; sem imagens novas geradas.
+
+Rev13: alinhamento das telas 12/16; números brancos e ícones padronizados nas telas 21/24/25/31/37; fotografias originais de maior resolução nas telas 17/33/37/40; simulação obrigatória na tela 20; todos os sprites incorporados na versão HTML autônoma.
+
+Rev14: checkpoint nativo sem iframe, assets incorporados; bloqueios de exploração dos seis itens e confirmação explícita da simulação; alinhamento dos cards 12 e 16; fotografia de contemplação em alta resolução.
