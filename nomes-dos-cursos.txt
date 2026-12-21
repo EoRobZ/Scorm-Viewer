@@ -1,6 +1,6 @@
-﻿Curso 01: Seguro de Vida Comportamental
-Curso 02: Seguro de Vida Técnico
-Curso 03: 
-Curso 04: 
-Curso 05: Consignado INSS Comportamental 
-Curso 06: Consignado INSS Técnico 
+﻿Curso 01: Seguro de Vida - Comportamental
+Curso 02: Seguro de Vida - Técnico
+Curso 03: ITAU Consórcio - Comportamental
+Curso 04: ITAU Consórcio - Técnico
+Curso 05: Consignado INSS - Comportamental 
+Curso 06: Consignado INSS - Técnico 
