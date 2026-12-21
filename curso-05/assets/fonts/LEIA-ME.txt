@@ -1,0 +1,1 @@
+Copie aqui os quatro arquivos originais do ZIP ITAU fornecido: ItauDisplayPro_Rg.ttf, ItauDisplayPro_XBd.ttf, ItauTextPro_Rg.ttf, ItauTextPro_Bd.ttf. A prévia usa fonte local ou Arial quando os arquivos não estão presentes.

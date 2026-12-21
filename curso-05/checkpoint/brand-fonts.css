@@ -1,0 +1,4 @@
+@font-face{font-family:"Itaú Display Pro";font-style:normal;font-weight:400;src:local("Itau Display Pro Regular"),local("ItauDisplayPro-Regular"),url("../assets/fonts/ItauDisplayPro_Rg.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Itaú Display Pro";font-style:normal;font-weight:800;src:local("Itau Display Pro XBold"),local("ItauDisplayPro-XBold"),url("../assets/fonts/ItauDisplayPro_XBd.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Itaú Text Pro";font-style:normal;font-weight:400;src:local("Itau Text Pro Regular"),local("ItauTextPro-Regular"),url("../assets/fonts/ItauTextPro_Rg.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Itaú Text Pro";font-style:normal;font-weight:700;src:local("Itau Text Pro Bold"),local("ItauTextPro-Bold"),url("../assets/fonts/ItauTextPro_Bd.ttf") format("truetype");font-display:swap}

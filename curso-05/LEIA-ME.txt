@@ -1,0 +1,22 @@
+ITAÚ | PAPO DE CONSIGNADO INSS — TRILHA COMPORTAMENTAL
+Versão 2.3 — refinamentos das telas 7, 8 e 9
+
+29 telas • 3 checkpoints originais de plataforma • 4 desafios finais • 7 questões avaliativas • 700 pontos possíveis.
+Pós-treinamento: sem vídeos, sem narração, sem dependências externas.
+
+TESTE: importar o ZIP sem descompactar no SCORM Cloud ou LMS SCORM 1.2.
+LOCAL: descompactar tudo e abrir index.html em servidor local (por exemplo, python -m http.server 8000). A prévia HTML independente é entregue separadamente e pode ser aberta diretamente.
+
+FONTES: o pacote segue o mesmo fluxo do curso de referência. A família Itaú Display Pro e Itaú Text Pro é priorizada; se não estiver instalada, usa Arial. Para publicar com as fontes oficiais que você já possui, extraia o ZIP e rode, dentro da pasta extraída: python Preparar_Fontes.py "caminho/do/ITAU(1).zip". O script adiciona as quatro fontes do seu próprio arquivo, atualiza o manifesto e produz um ZIP pronto para importação. Não há arquivos de fonte redistribuídos no pacote.
+
+EDITÁVEL: index.html (todas as telas), style.css (identidade e layouts), app.js (navegação, atividades e SCORM), checkpoint-data.js (perguntas), checkpoint/ (jogo original e assets), assets/ (fotos, ícones e helpcard).
+
+AVALIAÇÃO: 100 pontos por acerto na primeira tentativa; as 7 respostas valem 100% da nota. Nos checkpoints pode-se tentar novamente para praticar, sem alterar o resultado da primeira resposta. Os exercícios de exploração e decisão formativa são obrigatórios, mas não pontuam. A conclusão depende das 29 telas e das atividades obrigatórias.
+
+MÍDIAS: fotografias ilustrativas geradas especificamente para este curso; três desafios usam composições gráficas contextuais. Os retratos não são imagens oficiais dos atores. Não há fotografias do Consórcio no pacote. Feedbacks positivos usam laranja escuro e texto escuro com marcadores de acerto. Helpcard fornecido pela cliente mantido como material de consulta.
+
+QA DA BASE V2.0: navegação pelas 29 telas, interação, jogo (caminhar, pular, responder e chegar à bandeira), conclusão e envio de nota testados no navegador com API SCORM simulada; resolução 1440×900, mobile 390×844. Nenhum erro JavaScript identificado no fluxo de acerto completo. Homologação no LMS real e validação editorial da cliente continuam necessárias.
+
+V2.3: nova fotografia horizontal na tela 7; painel de instruções e síntese da tela 8 entram depois dos cards; tela 9 usa exclusivamente números nos cards de etapas. Sem mudanças na lógica de avaliação.
+
+V2.5: revisão de qualidade visual. Fundo 24 e cena 28 com duas novas fotografias 1672×941, WebP sem perdas. Telas 10–13: ilustrações vetoriais contextuais no lugar dos retratos de resolução crítica. Ajuste de proporção das cenas dos desafios. As fotografias de 1, 3, 5, 7 (esquerda), 19, 21, 22, 25–27 permanecem nas dimensões de origem; as cenas principais ainda precisam de substituição fotográfica em maior resolução. Nenhum conteúdo, resposta, pontuação ou lógica SCORM alterados.
