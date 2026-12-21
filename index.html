@@ -20,7 +20,7 @@
 // CONFIGURAÇÃO DOS CURSOS — altere apenas esta lista se precisar.
 // pasta: nome EXATO da pasta no GitHub (respeite maiúsculas/minúsculas).
 // nome: opcional. Vazio = título automático do imsmanifest.xml; na falta dele, nome da pasta.
-// entrada: opcional. Vazio = story.html (publicação do Storyline).
+// entrada: opcional. Vazio = detecta story.html ou index.html automaticamente.
 const cursos = [
   { pasta: 'curso-01', nome: '' },
   { pasta: 'curso-02', nome: '' },
@@ -52,15 +52,15 @@ async function tituloScorm(base) {
 function montar(curso, i) {
   const numero = String(i+1).padStart(2,'0');
   const base = caminho(curso.pasta);
-  const entrada = curso.entrada || 'story.html';
-  const url = base + entrada.split('/').map(encodeURIComponent).join('/');
+  const entradas = curso.entrada ? [curso.entrada, 'story.html', 'index.html'] : ['story.html', 'index.html'];
+  const urls = [...new Set(entradas)].map(entrada => base + entrada.split('/').map(encodeURIComponent).join('/'));
   const nomeManual = limpar(curso.nome);
   const nomeInicial = nomeManual || formatarPasta(curso.pasta);
   const card = document.createElement('article');
   card.className = 'card';
   card.innerHTML = `<div class="art" aria-hidden="true"><span class="art-label">Projeto / EAD</span><span class="art-number">${numero}</span><span class="art-title"></span><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="60" cy="60" r="56" opacity=".4" stroke-dasharray="2 6"/><circle cx="60" cy="60" r="43"/><path d="M51 41l28 19-28 19z" fill="currentColor" stroke="none"/></svg><span class="corner">INTERATIVO / ${numero}</span></div><div class="content"><div class="meta">Treinamento digital</div><h2></h2><p class="desc">Acesse o conteúdo para visualização e validação.</p><p class="status" role="status"></p><a class="cta" target="_blank" rel="noopener noreferrer">Acessar treinamento<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div>`;
   const link = card.querySelector('.cta');
-  link.href = url;
+  link.href = urls[0];
   function atualizarNome(nome) {
     card.querySelector('h2').textContent = nome;
     card.querySelector('.art-title').textContent = nome;
@@ -70,15 +70,29 @@ function montar(curso, i) {
   grid.append(card);
   if (location.protocol !== 'file:') {
     if (!nomeManual) tituloScorm(base).then(nome => { if (nome) atualizarNome(nome); }).catch(() => {});
-    // Detecta uma pasta ainda sem o arquivo inicial no GitHub Pages.
-    fetch(url,{method:'HEAD',cache:'no-cache'}).then(r => {
-      if (r.status === 404 || r.status === 410) {
-        card.querySelector('.status').textContent = 'Conteúdo ainda não publicado.';
-        link.removeAttribute('href');
-        link.setAttribute('aria-disabled','true');
-        link.firstChild.textContent = 'Aguardando publicação';
+    // Verifica os dois formatos de publicação, sem renomear arquivos do curso.
+    const status = card.querySelector('.status');
+    link.removeAttribute('href');
+    link.setAttribute('aria-disabled','true');
+    link.firstChild.textContent = 'Verificando treinamento…';
+    (async () => {
+      let incerto = false;
+      for (const url of urls) {
+        try {
+          let r = await fetch(url, {method:'HEAD',cache:'no-cache'});
+          if (r.status === 405 || r.status === 501) r = await fetch(url,{cache:'no-cache'});
+          if (r.ok) {
+            link.href = url;
+            link.removeAttribute('aria-disabled');
+            link.firstChild.textContent = 'Acessar treinamento';
+            return;
+          }
+          if (r.status !== 404 && r.status !== 410) incerto = true;
+        } catch (_) { incerto = true; }
       }
-    }).catch(() => {});
+      status.textContent = incerto ? 'Não foi possível verificar o conteúdo. Confira a conexão e a publicação.' : 'Conteúdo ainda não publicado.';
+      link.firstChild.textContent = incerto ? 'Verificação indisponível' : 'Aguardando publicação';
+    })();
   }
 }
 // Os nomes personalizados ficam em nomes-dos-cursos.txt.
